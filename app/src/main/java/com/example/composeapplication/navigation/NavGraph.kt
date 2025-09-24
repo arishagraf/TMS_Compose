@@ -7,9 +7,9 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.composeapplication.screens.FavoritesDetailScreen
-import com.example.composeapplication.screens.FavoritesScreen
-import com.example.composeapplication.screens.HomeScreen
+import com.example.composeapplication.presentation.screens.FavoritesDetailScreen
+import com.example.composeapplication.presentation.screens.FavoritesScreen
+import com.example.composeapplication.presentation.screens.HomeScreen
 
 @Composable
 fun NavGraph() {

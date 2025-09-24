@@ -1,4 +1,4 @@
-package com.example.composeapplication.screens.components
+package com.example.composeapplication.presentation.screens.components
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Row

@@ -1,4 +1,4 @@
-package com.example.composeapplication.screens
+package com.example.composeapplication.presentation.screens
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
@@ -24,7 +24,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.composeapplication.R
-import com.example.composeapplication.screens.components.AppToolBar
+import com.example.composeapplication.presentation.screens.components.AppToolBar
 
 @Composable
 fun FavoritesDetailScreen(
