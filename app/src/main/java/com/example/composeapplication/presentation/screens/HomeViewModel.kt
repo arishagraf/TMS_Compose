@@ -31,9 +31,14 @@ class HomeViewModel @Inject constructor(
     private val _state = MutableStateFlow(HomeState(isLoading = true))
     val state: StateFlow<HomeState> = _state
 
-    fun getPosts() {
+    fun getPostsFromApi() {
         viewModelScope.launch {
             getPostsFromApiUseCase.invoke()
+        }
+    }
+
+    fun getPostsFromDataBase() {
+        viewModelScope.launch {
             getPostsFromDatabase()
         }
     }

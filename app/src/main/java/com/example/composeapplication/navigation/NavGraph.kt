@@ -42,8 +42,8 @@ fun NavGraph() {
                 val desc = stackEntry.arguments?.getString("desc")
 
                 FavoritesDetailScreen(
-                    title = title ?: "not received title",
-                    description = desc ?: "not received desc",
+                    title = title ?: "",
+                    description = desc ?: "",
                     onMoveBackClick = {
                         navController.popBackStack()
                     }

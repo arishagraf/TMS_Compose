@@ -40,12 +40,13 @@ fun HomeScreen(
     val state by viewModel.state.collectAsState()
     val items by state.list.collectAsState(emptyList())
 
-//    LaunchedEffect(items) {
-//        viewModel.getPosts()
-//        if (items.isNotEmpty()) {
-//            println("changed: ${items.first()}")
-//        }
-//    }
+    LaunchedEffect(Unit) {
+        viewModel.getPostsFromApi()
+    }
+
+    LaunchedEffect(state.list) {
+        viewModel.getPostsFromDataBase()
+    }
 
     when (state.isLoading) {
         true -> ProgressIndicator()
@@ -70,7 +71,6 @@ fun ItemsContent(
     Column(
         modifier = Modifier.fillMaxSize(),
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center
     ) {
         LazyColumn {
             items(items) { item ->
@@ -79,7 +79,9 @@ fun ItemsContent(
                         onItemClick?.invoke(item.title, item.body)
                     }
                 ) {
-                    Row {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
                         ItemContent(item = item)
                         if (shouldShowFavIcon) {
                             Box(
