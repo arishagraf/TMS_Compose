@@ -10,6 +10,7 @@ import androidx.navigation.compose.rememberNavController
 import com.example.composeapplication.presentation.screens.FavoritesDetailScreen
 import com.example.composeapplication.presentation.screens.FavoritesScreen
 import com.example.composeapplication.presentation.screens.HomeScreen
+import com.example.composeapplication.presentation.screens.MapScreen
 
 @Composable
 fun NavGraph() {
@@ -48,6 +49,9 @@ fun NavGraph() {
                         navController.popBackStack()
                     }
                 )
+            }
+            composable("map") {
+                MapScreen()
             }
         }
     }

@@ -20,11 +20,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.composeapplication.R
 import com.example.composeapplication.presentation.screens.components.AppToolBar
+import com.example.composeapplication.presentation.screens.utlis.space_0_50
+import com.example.composeapplication.presentation.screens.utlis.space_1_50
+import com.example.composeapplication.presentation.screens.utlis.space_2
 
 @Composable
 fun FavoritesDetailScreen(
@@ -35,10 +39,10 @@ fun FavoritesDetailScreen(
     Column {
         AppToolBar(
             onMoveBackClick = onMoveBackClick,
-            title = "Favorites Detail"
+            title = stringResource(R.string.favourite_details_screen_title)
         )
         Column(
-            modifier = Modifier.padding(16.dp),
+            modifier = Modifier.padding(space_2 + space_0_50),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Spacer(modifier = Modifier.height(60.dp))
@@ -52,13 +56,13 @@ fun FavoritesDetailScreen(
                 text = title,
                 fontSize = 24.sp
             )
-            Spacer(modifier = Modifier.height(16.dp))
+            Spacer(modifier = Modifier.height(space_2 + space_0_50))
             Text(
                 text = description,
                 fontSize = 20.sp,
                 textAlign = TextAlign.Center
             )
-            Spacer(modifier = Modifier.height(40.dp))
+            Spacer(modifier = Modifier.height(space_1_50.times(4)))
             Button(
                 modifier = Modifier.fillMaxWidth(),
                 onClick = onMoveBackClick

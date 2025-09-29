@@ -43,6 +43,16 @@ android {
 
 dependencies {
 
+    //Google Maps
+    implementation("com.google.android.gms:play-services-maps:18.1.0")
+    implementation("com.google.maps.android:maps-compose:2.11.0")
+
+    //fusedLocationProvider
+    implementation("com.google.android.gms:play-services-location:21.3.0")
+
+    //accompanist
+    implementation("com.google.accompanist:accompanist-permissions:0.37.0")
+
     //Hilt
     implementation(libs.hilt.android)
     kapt(libs.hilt.compiler)
