@@ -43,6 +43,27 @@ android {
 
 dependencies {
 
+    testImplementation("org.junit.jupiter:junit-jupiter:5.10.0")
+
+    //Coroutines test
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
+
+    //Flow test
+    testImplementation("app.cash.turbine:turbine:1.1.0")
+
+    //Mockito
+    testImplementation("org.mockito:mockito-core:5.11.0")
+
+    //Mockito utils
+    testImplementation("org.mockito.kotlin:mockito-kotlin:5.3.1")
+
+    //Robolectic
+    testImplementation("org.robolectric:robolectric:4.12.2")
+
+    //assert utils
+    testImplementation(kotlin("test"))
+
+
     //Google Maps
     implementation("com.google.android.gms:play-services-maps:18.1.0")
     implementation("com.google.maps.android:maps-compose:2.11.0")
